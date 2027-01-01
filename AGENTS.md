@@ -16,6 +16,8 @@ The public page of [Hilos y Latas](https://github.com/hilosylatas), at https://h
 2. **Keep the favicon at `/favicon.ico`,** with a 64px image that fills the whole square. Claude gets it through Google, asks for 64px, and puts white behind anything transparent.
 3. **Use only GitHub's own actions** in the workflow, pinned to a commit. The publish job must never run npm, so that nothing from npm can change what is published.
 
+4. **Keep the logos as PNGs.** They are the ones in the organization's profile, at twice their size. Those are SVGs with a mask, and Safari sometimes draws them as a solid box.
+
 ## Wording
 
 - Write for users and people who host it themselves, in English.
