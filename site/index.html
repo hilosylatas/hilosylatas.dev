@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="content-security-policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width">
+    <meta name="description" content="Connect iMessage to your AI agents. Runs on your Mac, and works with any agent that supports MCP.">
+    <title>Hilos y Latas</title>
+    <link rel="canonical" href="https://hilosylatas.dev/">
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+    <link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <main>
+      <h1>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="/logo-dark.svg">
+          <img src="/logo-light.svg" alt="Hilos y Latas" width="945" height="230">
+        </picture>
+      </h1>
+      <p><strong>Hilos y Latas</strong> (“strings and cans”) is the missing connector for iMessage so your AI agents can work with your text messages as they do with your email. It runs on your Mac, and works with any agent that supports <a href="https://modelcontextprotocol.io">MCP</a>.</p>
+      <p>Hilos y Latas is designed with a security-first mindset because text communications are more personal than email. With your permission, it can read and send iMessage, SMS and RCS, including group chats with Android users.</p>
+      <p class="note"><strong>Status: early development.</strong> All three parts work together today, but the design is still evolving.</p>
+      <h2>The parts</h2>
+      <ul>
+        <li><a href="https://github.com/hilosylatas/lata">lata</a> (the can) runs on your Mac. It reads your messages and contacts, and decides what agents may see and send.</li>
+        <li><a href="https://github.com/hilosylatas/hilo">hilo</a> (the string) lets agents in the cloud reach lata through an encrypted relay.</li>
+        <li><a href="https://github.com/hilosylatas/etiqueta">etiqueta</a> (the label) is a web app you run on your iPhone to approve certain requests from an agent, such as allowing a new message sender or recipient.</li>
+      </ul>
+      <p>All three are open source, and you can host everything yourself.</p>
+      <h2>What agents can do</h2>
+      <ul>
+        <li><strong>Reading:</strong> by default, agents see texts only from your contacts. If someone else messages you, the agent only sees the arrival of a message unless you allow that sender.</li>
+        <li><strong>Sending</strong> is off unless you enable it. When enabled, agents can reply once when someone you know writes. Anything else needs your approval, unless you’ve allowed the recipient.</li>
+      </ul>
+      <p class="note"><strong>Warning:</strong> Anyone who can text you can put words in front of your agent. See what lata <a href="https://github.com/hilosylatas/lata/blob/main/docs/privacy-and-security.md">does and doesn’t protect against</a>.</p>
+      <h2>Get started</h2>
+      <ul>
+        <li>For an agent on your Mac: <a href="https://github.com/hilosylatas/lata/blob/main/docs/setup.md">set up lata</a>.</li>
+        <li>For an agent in the cloud: <a href="https://github.com/hilosylatas/hilo/blob/main/docs/setup.md">set up hilo</a>, which starts lata for you.</li>
+      </ul>
+      <p>In either case, you need a Mac that stays on and signed in to Messages.</p>
+      <p>To learn more, see <a href="https://github.com/hilosylatas">Hilos y Latas on GitHub</a>.</p>
+      <footer>
+        <p>Not affiliated with or endorsed by Apple. iMessage is a trademark of Apple Inc.</p>
+      </footer>
+    </main>
+  </body>
+</html>
